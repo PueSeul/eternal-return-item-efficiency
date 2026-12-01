@@ -49836,35 +49836,35 @@
               {
                 "level": 1,
                 "baseDamage": 16,
-                "attackPowerRatio": 0.18,
+                "attackPowerRatio": 0.15,
                 "skillAmpRatio": 0
               },
               {
                 "level": 2,
                 "baseDamage": 20,
-                "attackPowerRatio": 0.18,
+                "attackPowerRatio": 0.15,
                 "skillAmpRatio": 0
               },
               {
                 "level": 3,
                 "baseDamage": 24,
-                "attackPowerRatio": 0.18,
+                "attackPowerRatio": 0.15,
                 "skillAmpRatio": 0
               },
               {
                 "level": 4,
                 "baseDamage": 28,
-                "attackPowerRatio": 0.18,
+                "attackPowerRatio": 0.15,
                 "skillAmpRatio": 0
               },
               {
                 "level": 5,
                 "baseDamage": 32,
-                "attackPowerRatio": 0.18,
+                "attackPowerRatio": 0.15,
                 "skillAmpRatio": 0
               }
             ],
-            "raw": "추가 피해량 [16 / 20 / 24 / 28 / 32] (+공격력의 18%)"
+            "raw": "에너지 트레이스(W) > 추가 에너지 화살 피해량 16/20/24/28/32(+공격력의 18%) → 16/20/24/28/32(+공격력의 15%)"
           }
         ]
       },

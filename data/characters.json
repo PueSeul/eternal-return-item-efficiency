@@ -1655,7 +1655,7 @@
     "id": "92",
     "name": "메이사",
     "imageUrl": "https://cdn.dak.gg/assets/er/game-assets/13.2.0/CharProfile_Meissa_S000.png",
-    "attackPower": 34,
+    "attackPower": 31,
     "attackPowerPerLevel": 5,
     "masteries": {
       "활": {

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T03:02:18.699Z",
+  "fetchedAt": "2026-12-01T09:41:30.803Z",
   "dakggVersion": "13.2.0",
   "patch": {
     "id": 3982,
@@ -25,10 +25,82 @@
         "title": "13.2b 핫픽스",
         "url": "https://playeternalreturn.com/posts/news/3995",
         "createdAt": "2026-11-27T08:47:00.000000Z"
+      },
+      {
+        "id": 3996,
+        "title": "13.2c 핫픽스",
+        "url": "https://playeternalreturn.com/posts/news/3996",
+        "createdAt": "2026-12-01T05:41:35.000000Z"
       }
     ]
   },
-  "overrides": [],
+  "overrides": [
+    {
+      "type": "skill",
+      "characterId": "92",
+      "name": "메이사",
+      "skill": "W",
+      "level": 1,
+      "field": "attackPowerRatio",
+      "stat": "추가 피해량 1레벨 attackPowerRatio",
+      "dakgg": 0.18,
+      "patchnote": 0.15,
+      "text": "에너지 트레이스(W) > 추가 에너지 화살 피해량 16/20/24/28/32(+공격력의 18%) → 16/20/24/28/32(+공격력의 15%)",
+      "label": "추가 피해량"
+    },
+    {
+      "type": "skill",
+      "characterId": "92",
+      "name": "메이사",
+      "skill": "W",
+      "level": 2,
+      "field": "attackPowerRatio",
+      "stat": "추가 피해량 2레벨 attackPowerRatio",
+      "dakgg": 0.18,
+      "patchnote": 0.15,
+      "text": "에너지 트레이스(W) > 추가 에너지 화살 피해량 16/20/24/28/32(+공격력의 18%) → 16/20/24/28/32(+공격력의 15%)",
+      "label": "추가 피해량"
+    },
+    {
+      "type": "skill",
+      "characterId": "92",
+      "name": "메이사",
+      "skill": "W",
+      "level": 3,
+      "field": "attackPowerRatio",
+      "stat": "추가 피해량 3레벨 attackPowerRatio",
+      "dakgg": 0.18,
+      "patchnote": 0.15,
+      "text": "에너지 트레이스(W) > 추가 에너지 화살 피해량 16/20/24/28/32(+공격력의 18%) → 16/20/24/28/32(+공격력의 15%)",
+      "label": "추가 피해량"
+    },
+    {
+      "type": "skill",
+      "characterId": "92",
+      "name": "메이사",
+      "skill": "W",
+      "level": 4,
+      "field": "attackPowerRatio",
+      "stat": "추가 피해량 4레벨 attackPowerRatio",
+      "dakgg": 0.18,
+      "patchnote": 0.15,
+      "text": "에너지 트레이스(W) > 추가 에너지 화살 피해량 16/20/24/28/32(+공격력의 18%) → 16/20/24/28/32(+공격력의 15%)",
+      "label": "추가 피해량"
+    },
+    {
+      "type": "skill",
+      "characterId": "92",
+      "name": "메이사",
+      "skill": "W",
+      "level": 5,
+      "field": "attackPowerRatio",
+      "stat": "추가 피해량 5레벨 attackPowerRatio",
+      "dakgg": 0.18,
+      "patchnote": 0.15,
+      "text": "에너지 트레이스(W) > 추가 에너지 화살 피해량 16/20/24/28/32(+공격력의 18%) → 16/20/24/28/32(+공격력의 15%)",
+      "label": "추가 피해량"
+    }
+  ],
   "skipped": [
     {
       "type": "skill",
