@@ -49687,35 +49687,35 @@
           {
             "level": 1,
             "baseDamage": 20,
-            "attackPowerRatio": 1.2,
+            "attackPowerRatio": 1.1,
             "skillAmpRatio": 0
           },
           {
             "level": 2,
             "baseDamage": 30,
-            "attackPowerRatio": 1.25,
+            "attackPowerRatio": 1.15,
             "skillAmpRatio": 0
           },
           {
             "level": 3,
             "baseDamage": 40,
-            "attackPowerRatio": 1.3,
+            "attackPowerRatio": 1.2,
             "skillAmpRatio": 0
           },
           {
             "level": 4,
             "baseDamage": 50,
-            "attackPowerRatio": 1.35,
+            "attackPowerRatio": 1.25,
             "skillAmpRatio": 0
           },
           {
             "level": 5,
             "baseDamage": 60,
-            "attackPowerRatio": 1.4,
+            "attackPowerRatio": 1.3,
             "skillAmpRatio": 0
           }
         ],
-        "raw": "피해량 [20 / 30 / 40 / 50 / 60] (+공격력의 120% / 125% / 130% / 135% / 140%)",
+        "raw": "포커스 애로우(Q) > 피해량 20/30/40/50/60(+공격력의 120/125/130/135/140%) → 20/30/40/50/60(+공격력의 110/115/120/125/130%)",
         "sourceLabel": "피해량",
         "entries": [
           {
@@ -49724,35 +49724,35 @@
               {
                 "level": 1,
                 "baseDamage": 20,
-                "attackPowerRatio": 1.2,
+                "attackPowerRatio": 1.1,
                 "skillAmpRatio": 0
               },
               {
                 "level": 2,
                 "baseDamage": 30,
-                "attackPowerRatio": 1.25,
+                "attackPowerRatio": 1.15,
                 "skillAmpRatio": 0
               },
               {
                 "level": 3,
                 "baseDamage": 40,
-                "attackPowerRatio": 1.3,
+                "attackPowerRatio": 1.2,
                 "skillAmpRatio": 0
               },
               {
                 "level": 4,
                 "baseDamage": 50,
-                "attackPowerRatio": 1.35,
+                "attackPowerRatio": 1.25,
                 "skillAmpRatio": 0
               },
               {
                 "level": 5,
                 "baseDamage": 60,
-                "attackPowerRatio": 1.4,
+                "attackPowerRatio": 1.3,
                 "skillAmpRatio": 0
               }
             ],
-            "raw": "피해량 [20 / 30 / 40 / 50 / 60] (+공격력의 120% / 125% / 130% / 135% / 140%)"
+            "raw": "포커스 애로우(Q) > 피해량 20/30/40/50/60(+공격력의 120/125/130/135/140%) → 20/30/40/50/60(+공격력의 110/115/120/125/130%)"
           }
         ]
       },
@@ -49883,41 +49883,41 @@
           {
             "level": 1,
             "baseDamage": 50,
-            "attackPowerRatio": 0.35,
+            "attackPowerRatio": 0.3,
             "skillAmpRatio": 0,
             "extraRatios": [
               {
                 "stat": "대상 현재 체력",
-                "ratio": 0.05
+                "ratio": 0.04
               }
             ]
           },
           {
             "level": 2,
             "baseDamage": 67,
-            "attackPowerRatio": 0.35,
+            "attackPowerRatio": 0.3,
             "skillAmpRatio": 0,
             "extraRatios": [
               {
                 "stat": "대상 현재 체력",
-                "ratio": 0.05
+                "ratio": 0.04
               }
             ]
           },
           {
             "level": 3,
             "baseDamage": 84,
-            "attackPowerRatio": 0.35,
+            "attackPowerRatio": 0.3,
             "skillAmpRatio": 0,
             "extraRatios": [
               {
                 "stat": "대상 현재 체력",
-                "ratio": 0.05
+                "ratio": 0.04
               }
             ]
           }
         ],
-        "raw": "1타 피해량 [50 / 67 / 84] (+공격력의 35%) (+대상 현재 체력의 5%)",
+        "raw": "퍼펙트 텐(R) > 1타 피해량 50/67/84(+공격력의 35%)(+대상 현재 체력의 5%) → 50/67/84(+공격력의 30%)(+대상 현재 체력의 4%)",
         "sourceLabel": "1타 피해량",
         "entries": [
           {
@@ -49926,83 +49926,83 @@
               {
                 "level": 1,
                 "baseDamage": 50,
-                "attackPowerRatio": 0.35,
+                "attackPowerRatio": 0.3,
                 "skillAmpRatio": 0,
                 "extraRatios": [
                   {
                     "stat": "대상 현재 체력",
-                    "ratio": 0.05
+                    "ratio": 0.04
                   }
                 ]
               },
               {
                 "level": 2,
                 "baseDamage": 67,
-                "attackPowerRatio": 0.35,
+                "attackPowerRatio": 0.3,
                 "skillAmpRatio": 0,
                 "extraRatios": [
                   {
                     "stat": "대상 현재 체력",
-                    "ratio": 0.05
+                    "ratio": 0.04
                   }
                 ]
               },
               {
                 "level": 3,
                 "baseDamage": 84,
-                "attackPowerRatio": 0.35,
+                "attackPowerRatio": 0.3,
                 "skillAmpRatio": 0,
                 "extraRatios": [
                   {
                     "stat": "대상 현재 체력",
-                    "ratio": 0.05
+                    "ratio": 0.04
                   }
                 ]
               }
             ],
-            "raw": "1타 피해량 [50 / 67 / 84] (+공격력의 35%) (+대상 현재 체력의 5%)"
+            "raw": "퍼펙트 텐(R) > 1타 피해량 50/67/84(+공격력의 35%)(+대상 현재 체력의 5%) → 50/67/84(+공격력의 30%)(+대상 현재 체력의 4%)"
           },
           {
             "label": "2타 피해량",
             "levels": [
               {
                 "level": 1,
-                "baseDamage": 150,
+                "baseDamage": 100,
                 "attackPowerRatio": 1.2,
                 "skillAmpRatio": 0,
                 "extraRatios": [
                   {
                     "stat": "대상 잃은 체력",
-                    "ratio": 0.12
+                    "ratio": 0.1
                   }
                 ]
               },
               {
                 "level": 2,
-                "baseDamage": 250,
+                "baseDamage": 200,
                 "attackPowerRatio": 1.2,
                 "skillAmpRatio": 0,
                 "extraRatios": [
                   {
                     "stat": "대상 잃은 체력",
-                    "ratio": 0.12
+                    "ratio": 0.1
                   }
                 ]
               },
               {
                 "level": 3,
-                "baseDamage": 350,
+                "baseDamage": 300,
                 "attackPowerRatio": 1.2,
                 "skillAmpRatio": 0,
                 "extraRatios": [
                   {
                     "stat": "대상 잃은 체력",
-                    "ratio": 0.12
+                    "ratio": 0.1
                   }
                 ]
               }
             ],
-            "raw": "2타 피해량 [150 / 250 / 350] (+공격력의 120%) (+대상 잃은 체력의 12%)"
+            "raw": "퍼펙트 텐(R) > 2타 피해량 150/250/350(+공격력의 120%)(+대상 잃은 체력의 12%) → 100/200/300(+공격력의 120%)(+대상 잃은 체력의 10%)"
           }
         ]
       }
