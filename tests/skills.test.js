@@ -156,11 +156,11 @@ test('실제 data/skills.json(있을 때): 아비게일 W·츠바메 P·블레�
   assert.equal(ab.auto.skillDamage, 80);
   assert.ok(ab.extras.includes('대상 현재 체력의 8% (+스킬 증폭의 2%)'), ab.extras.join(' / '));
   const tz = pickFirst('츠바메', 'P');
-  assert.equal(tz.auto.skillDamage, 30);
-  assert.ok(tz.extras.includes('대상 최대 체력의 4% (+추가 공격력의 4%)'), tz.extras.join(' / '));
+  assert.equal(tz.auto.skillDamage, 15);
+  assert.ok(tz.extras.includes('대상 최대 체력의 4% (+추가 공격력의 5%)'), tz.extras.join(' / '));
   const bl = pickFirst('블레어', 'Q');
   assert.equal(bl.auto.skillDamage, 20);
-  assert.ok(bl.extras.includes('추가 공격력의 90%'));
+  assert.ok(bl.extras.includes('추가 공격력의 80%'));
   // 레벨별 ratio 배열은 선택한 레벨의 값으로 표시
   const arr = { label: 'x', levels: [1, 2, 3].map((level) => ({ level, baseDamage: 1, extraRatios: [{ stat: '대상 최대 체력', ratio: [0.01, 0.02, 0.03], nested: [{ stat: '추가 공격력', ratio: [0.1, 0.2, 0.3] }] }] })) };
   assert.deepEqual(S.extraRatioTexts(arr, 2), ['대상 최대 체력의 2% (+추가 공격력의 20%)']);
