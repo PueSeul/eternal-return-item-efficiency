@@ -44,7 +44,7 @@
     "attackPowerPerLevel": 4.1,
     "masteries": {
       "권총": {
-        "skillAmpRatio": 0.043,
+        "skillAmpRatio": 0.044,
         "attackPowerRatio": 0,
         "attackSpeedRatio": 0.035,
         "increaseBasicAttackDamageRatio": 0,
@@ -366,7 +366,7 @@
     "attackPowerPerLevel": 3.4,
     "masteries": {
       "권총": {
-        "skillAmpRatio": 0.042,
+        "skillAmpRatio": 0.041,
         "attackPowerRatio": 0,
         "attackSpeedRatio": 0.025,
         "increaseBasicAttackDamageRatio": 0,
@@ -456,7 +456,7 @@
         "skillAmpRatio": 0,
         "attackPowerRatio": 0,
         "attackSpeedRatio": 0.04,
-        "increaseBasicAttackDamageRatio": 0.015,
+        "increaseBasicAttackDamageRatio": 0.014,
         "attackPower": 0
       }
     }
@@ -602,7 +602,7 @@
       "망치": {
         "skillAmpRatio": 0.046,
         "attackPowerRatio": 0,
-        "attackSpeedRatio": 0.03,
+        "attackSpeedRatio": 0.035,
         "increaseBasicAttackDamageRatio": 0,
         "attackPower": 0
       },
@@ -781,7 +781,7 @@
     "attackPowerPerLevel": 4.5,
     "masteries": {
       "권총": {
-        "skillAmpRatio": 0.045,
+        "skillAmpRatio": 0.044,
         "attackPowerRatio": 0,
         "attackSpeedRatio": 0.033,
         "increaseBasicAttackDamageRatio": 0,
@@ -807,7 +807,7 @@
         "skillAmpRatio": 0,
         "attackPowerRatio": 0,
         "attackSpeedRatio": 0.026,
-        "increaseBasicAttackDamageRatio": 0.012,
+        "increaseBasicAttackDamageRatio": 0.013,
         "attackPower": 0
       }
     }
@@ -822,8 +822,8 @@
       "암기": {
         "skillAmpRatio": 0,
         "attackPowerRatio": 0,
-        "attackSpeedRatio": 0.031,
-        "increaseBasicAttackDamageRatio": 0.016,
+        "attackSpeedRatio": 0.028,
+        "increaseBasicAttackDamageRatio": 0.014,
         "attackPower": 0
       }
     }
@@ -966,7 +966,7 @@
       "창": {
         "skillAmpRatio": 0,
         "attackPowerRatio": 0,
-        "attackSpeedRatio": 0.035,
+        "attackSpeedRatio": 0.031,
         "increaseBasicAttackDamageRatio": 0.016,
         "attackPower": 0
       }
@@ -1611,7 +1611,7 @@
     "attackPowerPerLevel": 4.4,
     "masteries": {
       "권총": {
-        "skillAmpRatio": 0.044,
+        "skillAmpRatio": 0.043,
         "attackPowerRatio": 0,
         "attackSpeedRatio": 0.05,
         "increaseBasicAttackDamageRatio": 0,

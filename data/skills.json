@@ -3026,9 +3026,9 @@
         "levels": [
           {
             "level": 1,
-            "baseDamage": 50,
+            "baseDamage": 90,
             "attackPowerRatio": 0,
-            "skillAmpRatio": 0.85,
+            "skillAmpRatio": 0.9,
             "extraRatios": [
               {
                 "stat": "추가 공격력",
@@ -3038,9 +3038,9 @@
           },
           {
             "level": 2,
-            "baseDamage": 100,
+            "baseDamage": 130,
             "attackPowerRatio": 0,
-            "skillAmpRatio": 0.85,
+            "skillAmpRatio": 0.9,
             "extraRatios": [
               {
                 "stat": "추가 공격력",
@@ -3050,9 +3050,9 @@
           },
           {
             "level": 3,
-            "baseDamage": 150,
+            "baseDamage": 170,
             "attackPowerRatio": 0,
-            "skillAmpRatio": 0.85,
+            "skillAmpRatio": 0.9,
             "extraRatios": [
               {
                 "stat": "추가 공격력",
@@ -3062,9 +3062,9 @@
           },
           {
             "level": 4,
-            "baseDamage": 200,
+            "baseDamage": 210,
             "attackPowerRatio": 0,
-            "skillAmpRatio": 0.85,
+            "skillAmpRatio": 0.9,
             "extraRatios": [
               {
                 "stat": "추가 공격력",
@@ -3076,7 +3076,7 @@
             "level": 5,
             "baseDamage": 250,
             "attackPowerRatio": 0,
-            "skillAmpRatio": 0.85,
+            "skillAmpRatio": 0.9,
             "extraRatios": [
               {
                 "stat": "추가 공격력",
@@ -3085,7 +3085,7 @@
             ]
           }
         ],
-        "raw": "피해량 [50 / 100 / 150 / 200 / 250] (+추가 공격력의 90%) (+스킬 증폭의 85%)",
+        "raw": "발 밟기(Q) > 피해량 90/130/170/210/250(+추가 공격력의 90%)(+스킬 증폭의 85%) → 90/130/170/210/250(+추가 공격력의 90%)(+스킬 증폭의 90%)",
         "sourceLabel": "피해량",
         "entries": [
           {
@@ -3093,9 +3093,9 @@
             "levels": [
               {
                 "level": 1,
-                "baseDamage": 50,
+                "baseDamage": 90,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.85,
+                "skillAmpRatio": 0.9,
                 "extraRatios": [
                   {
                     "stat": "추가 공격력",
@@ -3105,9 +3105,9 @@
               },
               {
                 "level": 2,
-                "baseDamage": 100,
+                "baseDamage": 130,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.85,
+                "skillAmpRatio": 0.9,
                 "extraRatios": [
                   {
                     "stat": "추가 공격력",
@@ -3117,9 +3117,9 @@
               },
               {
                 "level": 3,
-                "baseDamage": 150,
+                "baseDamage": 170,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.85,
+                "skillAmpRatio": 0.9,
                 "extraRatios": [
                   {
                     "stat": "추가 공격력",
@@ -3129,9 +3129,9 @@
               },
               {
                 "level": 4,
-                "baseDamage": 200,
+                "baseDamage": 210,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.85,
+                "skillAmpRatio": 0.9,
                 "extraRatios": [
                   {
                     "stat": "추가 공격력",
@@ -3143,7 +3143,7 @@
                 "level": 5,
                 "baseDamage": 250,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.85,
+                "skillAmpRatio": 0.9,
                 "extraRatios": [
                   {
                     "stat": "추가 공격력",
@@ -3152,7 +3152,7 @@
                 ]
               }
             ],
-            "raw": "피해량 [50 / 100 / 150 / 200 / 250] (+추가 공격력의 90%) (+스킬 증폭의 85%)"
+            "raw": "발 밟기(Q) > 피해량 90/130/170/210/250(+추가 공격력의 90%)(+스킬 증폭의 85%) → 90/130/170/210/250(+추가 공격력의 90%)(+스킬 증폭의 90%)"
           }
         ]
       },
@@ -11164,35 +11164,35 @@
               {
                 "level": 1,
                 "baseDamage": 90,
-                "attackPowerRatio": 1,
+                "attackPowerRatio": 1.2,
                 "skillAmpRatio": 0
               },
               {
                 "level": 2,
                 "baseDamage": 130,
-                "attackPowerRatio": 1,
+                "attackPowerRatio": 1.2,
                 "skillAmpRatio": 0
               },
               {
                 "level": 3,
                 "baseDamage": 170,
-                "attackPowerRatio": 1,
+                "attackPowerRatio": 1.2,
                 "skillAmpRatio": 0
               },
               {
                 "level": 4,
                 "baseDamage": 210,
-                "attackPowerRatio": 1,
+                "attackPowerRatio": 1.2,
                 "skillAmpRatio": 0
               },
               {
                 "level": 5,
                 "baseDamage": 250,
-                "attackPowerRatio": 1,
+                "attackPowerRatio": 1.2,
                 "skillAmpRatio": 0
               }
             ],
-            "raw": "강화 피해량 [90 / 130 / 170 / 210 / 250] (+공격력의 100%)"
+            "raw": "레그샷(Q) > 강화 피해량 90/130/170/210/250(+공격력의 100%) → 90/130/170/210/250(+공격력의 120%)"
           }
         ]
       },
@@ -17829,35 +17829,35 @@
               {
                 "level": 1,
                 "baseDamage": 20,
-                "attackPowerRatio": 0.6,
+                "attackPowerRatio": 0.55,
                 "skillAmpRatio": 0
               },
               {
                 "level": 2,
                 "baseDamage": 40,
-                "attackPowerRatio": 0.6,
+                "attackPowerRatio": 0.55,
                 "skillAmpRatio": 0
               },
               {
                 "level": 3,
                 "baseDamage": 60,
-                "attackPowerRatio": 0.6,
+                "attackPowerRatio": 0.55,
                 "skillAmpRatio": 0
               },
               {
                 "level": 4,
                 "baseDamage": 80,
-                "attackPowerRatio": 0.6,
+                "attackPowerRatio": 0.55,
                 "skillAmpRatio": 0
               },
               {
                 "level": 5,
                 "baseDamage": 100,
-                "attackPowerRatio": 0.6,
+                "attackPowerRatio": 0.55,
                 "skillAmpRatio": 0
               }
             ],
-            "raw": "피해량 [20 / 40 / 60 / 80 / 100] (+공격력의 60%)"
+            "raw": "영감(W) > 피해량 20/40/60/80/100(+공격력의 60%) → 20/40/60/80/100(+공격력의 55%)"
           }
         ]
       },
@@ -18004,23 +18004,23 @@
           {
             "level": 1,
             "baseDamage": 10,
-            "attackPowerRatio": 0.3,
+            "attackPowerRatio": 0.25,
             "skillAmpRatio": 0
           },
           {
             "level": 2,
             "baseDamage": 30,
-            "attackPowerRatio": 0.3,
+            "attackPowerRatio": 0.25,
             "skillAmpRatio": 0
           },
           {
             "level": 3,
             "baseDamage": 50,
-            "attackPowerRatio": 0.3,
+            "attackPowerRatio": 0.25,
             "skillAmpRatio": 0
           }
         ],
-        "raw": "지속 피해량 [10 / 30 / 50] (+공격력의 30%)",
+        "raw": "걸작(R) > 지속 피해량 10/30/50(+공격력의 30%) → 10/30/50(+공격력의 25%)",
         "sourceLabel": "지속 피해량",
         "entries": [
           {
@@ -18029,23 +18029,23 @@
               {
                 "level": 1,
                 "baseDamage": 10,
-                "attackPowerRatio": 0.3,
+                "attackPowerRatio": 0.25,
                 "skillAmpRatio": 0
               },
               {
                 "level": 2,
                 "baseDamage": 30,
-                "attackPowerRatio": 0.3,
+                "attackPowerRatio": 0.25,
                 "skillAmpRatio": 0
               },
               {
                 "level": 3,
                 "baseDamage": 50,
-                "attackPowerRatio": 0.3,
+                "attackPowerRatio": 0.25,
                 "skillAmpRatio": 0
               }
             ],
-            "raw": "지속 피해량 [10 / 30 / 50] (+공격력의 30%)"
+            "raw": "걸작(R) > 지속 피해량 10/30/50(+공격력의 30%) → 10/30/50(+공격력의 25%)"
           },
           {
             "label": "마지막 피해량",
@@ -18370,30 +18370,30 @@
           },
           {
             "level": 2,
-            "baseDamage": 95,
+            "baseDamage": 100,
             "attackPowerRatio": 0,
             "skillAmpRatio": 0.6
           },
           {
             "level": 3,
-            "baseDamage": 130,
+            "baseDamage": 140,
             "attackPowerRatio": 0,
             "skillAmpRatio": 0.6
           },
           {
             "level": 4,
-            "baseDamage": 165,
+            "baseDamage": 180,
             "attackPowerRatio": 0,
             "skillAmpRatio": 0.6
           },
           {
             "level": 5,
-            "baseDamage": 200,
+            "baseDamage": 220,
             "attackPowerRatio": 0,
             "skillAmpRatio": 0.6
           }
         ],
-        "raw": "추가 피해량 [60 / 95 / 130 / 165 / 200] (+스킬 증폭의 60%)",
+        "raw": "페르소나(E) > 피해량 60/95/130/165/200(+스킬 증폭의 60%) → 60/100/140/180/220(+스킬 증폭의 60%)",
         "sourceLabel": "추가 피해량",
         "entries": [
           {
@@ -18407,30 +18407,30 @@
               },
               {
                 "level": 2,
-                "baseDamage": 95,
+                "baseDamage": 100,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0.6
               },
               {
                 "level": 3,
-                "baseDamage": 130,
+                "baseDamage": 140,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0.6
               },
               {
                 "level": 4,
-                "baseDamage": 165,
+                "baseDamage": 180,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0.6
               },
               {
                 "level": 5,
-                "baseDamage": 200,
+                "baseDamage": 220,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0.6
               }
             ],
-            "raw": "추가 피해량 [60 / 95 / 130 / 165 / 200] (+스킬 증폭의 60%)"
+            "raw": "페르소나(E) > 피해량 60/95/130/165/200(+스킬 증폭의 60%) → 60/100/140/180/220(+스킬 증폭의 60%)"
           }
         ]
       },
@@ -19150,7 +19150,7 @@
             "extraRatios": [
               {
                 "stat": "니나 공격력",
-                "ratio": 0.75
+                "ratio": 0.9
               }
             ]
           },
@@ -19162,7 +19162,7 @@
             "extraRatios": [
               {
                 "stat": "니나 공격력",
-                "ratio": 0.75
+                "ratio": 0.9
               }
             ]
           },
@@ -19174,7 +19174,7 @@
             "extraRatios": [
               {
                 "stat": "니나 공격력",
-                "ratio": 0.75
+                "ratio": 0.9
               }
             ]
           },
@@ -19186,7 +19186,7 @@
             "extraRatios": [
               {
                 "stat": "니나 공격력",
-                "ratio": 0.75
+                "ratio": 0.9
               }
             ]
           },
@@ -19198,12 +19198,12 @@
             "extraRatios": [
               {
                 "stat": "니나 공격력",
-                "ratio": 0.75
+                "ratio": 0.9
               }
             ]
           }
         ],
-        "raw": "[니나] 피해량 [70 / 90 / 110 / 130 / 150] (+니나 공격력의 75%)",
+        "raw": "공격 명령(Q) > [니나] 피해량 70/90/110/130/150(+니나 공격력의 80%) → 70/90/110/130/150(+니나 공격력의 90%)",
         "sourceLabel": "[니나] 피해량",
         "entries": [
           {
@@ -19217,7 +19217,7 @@
                 "extraRatios": [
                   {
                     "stat": "니나 공격력",
-                    "ratio": 0.75
+                    "ratio": 0.9
                   }
                 ]
               },
@@ -19229,7 +19229,7 @@
                 "extraRatios": [
                   {
                     "stat": "니나 공격력",
-                    "ratio": 0.75
+                    "ratio": 0.9
                   }
                 ]
               },
@@ -19241,7 +19241,7 @@
                 "extraRatios": [
                   {
                     "stat": "니나 공격력",
-                    "ratio": 0.75
+                    "ratio": 0.9
                   }
                 ]
               },
@@ -19253,7 +19253,7 @@
                 "extraRatios": [
                   {
                     "stat": "니나 공격력",
-                    "ratio": 0.75
+                    "ratio": 0.9
                   }
                 ]
               },
@@ -19265,12 +19265,12 @@
                 "extraRatios": [
                   {
                     "stat": "니나 공격력",
-                    "ratio": 0.75
+                    "ratio": 0.9
                   }
                 ]
               }
             ],
-            "raw": "[니나] 피해량 [70 / 90 / 110 / 130 / 150] (+니나 공격력의 75%)"
+            "raw": "공격 명령(Q) > [니나] 피해량 70/90/110/130/150(+니나 공격력의 80%) → 70/90/110/130/150(+니나 공격력의 90%)"
           }
         ]
       },
@@ -19537,7 +19537,7 @@
                 "extraRatios": [
                   {
                     "stat": "니나 공격력",
-                    "ratio": 0.6
+                    "ratio": 0.65
                   }
                 ]
               },
@@ -19549,7 +19549,7 @@
                 "extraRatios": [
                   {
                     "stat": "니나 공격력",
-                    "ratio": 0.6
+                    "ratio": 0.65
                   }
                 ]
               },
@@ -19561,7 +19561,7 @@
                 "extraRatios": [
                   {
                     "stat": "니나 공격력",
-                    "ratio": 0.6
+                    "ratio": 0.65
                   }
                 ]
               },
@@ -19573,7 +19573,7 @@
                 "extraRatios": [
                   {
                     "stat": "니나 공격력",
-                    "ratio": 0.6
+                    "ratio": 0.65
                   }
                 ]
               },
@@ -19585,12 +19585,12 @@
                 "extraRatios": [
                   {
                     "stat": "니나 공격력",
-                    "ratio": 0.6
+                    "ratio": 0.65
                   }
                 ]
               }
             ],
-            "raw": "[니나] 피해량 [50 / 80 / 110 / 140 / 170] (+니나 공격력의 60%)"
+            "raw": "퀼트 리퍼(E) > [니나] 피해량 50/80/110/140/170(+니나 공격력의 60%) → 50/80/110/140/170(+니나 공격력의 65%)"
           }
         ]
       },
@@ -20639,36 +20639,36 @@
             "levels": [
               {
                 "level": 1,
-                "baseDamage": 25,
+                "baseDamage": 40,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0.3
               },
               {
                 "level": 2,
-                "baseDamage": 35,
+                "baseDamage": 60,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0.3
               },
               {
                 "level": 3,
-                "baseDamage": 45,
+                "baseDamage": 80,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0.3
               },
               {
                 "level": 4,
-                "baseDamage": 55,
+                "baseDamage": 100,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0.3
               },
               {
                 "level": 5,
-                "baseDamage": 65,
+                "baseDamage": 120,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0.3
               }
             ],
-            "raw": "회복량 [25 / 35 / 45 / 55 / 65] (+스킬 증폭의 30%)"
+            "raw": "순환(E) > 체력 회복량 25/35/45/55/65(+스킬 증폭의 30%) → 40/60/80/100/120(+스킬 증폭의 30%)"
           }
         ]
       },
@@ -34294,22 +34294,22 @@
             "level": 1,
             "baseDamage": 50,
             "attackPowerRatio": 0,
-            "skillAmpRatio": 0.12
+            "skillAmpRatio": 0.15
           },
           {
             "level": 2,
             "baseDamage": 85,
             "attackPowerRatio": 0,
-            "skillAmpRatio": 0.12
+            "skillAmpRatio": 0.15
           },
           {
             "level": 3,
             "baseDamage": 120,
             "attackPowerRatio": 0,
-            "skillAmpRatio": 0.12
+            "skillAmpRatio": 0.15
           }
         ],
-        "raw": "체력 회복량 [50 / 85 / 120] (+스킬 증폭의 12%)",
+        "raw": "유물 탐구(P) > 회복량 50/85/120(+스킬 증폭의 12%) → 50/85/120(+스킬 증폭의 15%)",
         "sourceLabel": "체력 회복량",
         "entries": [
           {
@@ -34319,22 +34319,22 @@
                 "level": 1,
                 "baseDamage": 50,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.12
+                "skillAmpRatio": 0.15
               },
               {
                 "level": 2,
                 "baseDamage": 85,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.12
+                "skillAmpRatio": 0.15
               },
               {
                 "level": 3,
                 "baseDamage": 120,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.12
+                "skillAmpRatio": 0.15
               }
             ],
-            "raw": "체력 회복량 [50 / 85 / 120] (+스킬 증폭의 12%)"
+            "raw": "유물 탐구(P) > 회복량 50/85/120(+스킬 증폭의 12%) → 50/85/120(+스킬 증폭의 15%)"
           }
         ]
       },
@@ -35030,36 +35030,36 @@
             "levels": [
               {
                 "level": 1,
-                "baseDamage": 50,
+                "baseDamage": 70,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0.4
               },
               {
                 "level": 2,
-                "baseDamage": 75,
+                "baseDamage": 95,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0.4
               },
               {
                 "level": 3,
-                "baseDamage": 100,
+                "baseDamage": 120,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0.4
               },
               {
                 "level": 4,
-                "baseDamage": 125,
+                "baseDamage": 145,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0.4
               },
               {
                 "level": 5,
-                "baseDamage": 150,
+                "baseDamage": 170,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0.4
               }
             ],
-            "raw": "보호막 흡수량 [50 / 75 / 100 / 125 / 150] (+스킬 증폭의 40%)"
+            "raw": "호라이즌 클리브(W) > 보호막량 50/75/100/125/150(+스킬 증폭의 40%) → 70/95/120/145/170(+스킬 증폭의 40%)"
           }
         ]
       },
@@ -35209,7 +35209,7 @@
         "levels": [
           {
             "level": 1,
-            "baseDamage": 20,
+            "baseDamage": 40,
             "attackPowerRatio": 0,
             "skillAmpRatio": 0,
             "extraRatios": [
@@ -35221,7 +35221,7 @@
           },
           {
             "level": 2,
-            "baseDamage": 35,
+            "baseDamage": 60,
             "attackPowerRatio": 0,
             "skillAmpRatio": 0,
             "extraRatios": [
@@ -35233,7 +35233,7 @@
           },
           {
             "level": 3,
-            "baseDamage": 50,
+            "baseDamage": 80,
             "attackPowerRatio": 0,
             "skillAmpRatio": 0,
             "extraRatios": [
@@ -35244,7 +35244,7 @@
             ]
           }
         ],
-        "raw": "체력 회복량 [20 / 35 / 50] (+최대 체력의 3% / 4% / 5%)",
+        "raw": "플라즈마 베리어(P) > 체력 회복량 20/35/50(+최대 체력의 3/4/5%) → 40/60/80(+최대 체력의 3/4/5%)",
         "sourceLabel": "체력 회복량",
         "entries": [
           {
@@ -35252,7 +35252,7 @@
             "levels": [
               {
                 "level": 1,
-                "baseDamage": 20,
+                "baseDamage": 40,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0,
                 "extraRatios": [
@@ -35264,7 +35264,7 @@
               },
               {
                 "level": 2,
-                "baseDamage": 35,
+                "baseDamage": 60,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0,
                 "extraRatios": [
@@ -35276,7 +35276,7 @@
               },
               {
                 "level": 3,
-                "baseDamage": 50,
+                "baseDamage": 80,
                 "attackPowerRatio": 0,
                 "skillAmpRatio": 0,
                 "extraRatios": [
@@ -35287,7 +35287,7 @@
                 ]
               }
             ],
-            "raw": "체력 회복량 [20 / 35 / 50] (+최대 체력의 3% / 4% / 5%)"
+            "raw": "플라즈마 베리어(P) > 체력 회복량 20/35/50(+최대 체력의 3/4/5%) → 40/60/80(+최대 체력의 3/4/5%)"
           }
         ]
       },
@@ -37572,35 +37572,35 @@
           {
             "level": 1,
             "baseDamage": 4,
-            "attackPowerRatio": 0.25,
+            "attackPowerRatio": 0.2,
             "skillAmpRatio": 0
           },
           {
             "level": 2,
             "baseDamage": 8,
-            "attackPowerRatio": 0.25,
+            "attackPowerRatio": 0.2,
             "skillAmpRatio": 0
           },
           {
             "level": 3,
             "baseDamage": 12,
-            "attackPowerRatio": 0.25,
+            "attackPowerRatio": 0.2,
             "skillAmpRatio": 0
           },
           {
             "level": 4,
             "baseDamage": 16,
-            "attackPowerRatio": 0.25,
+            "attackPowerRatio": 0.2,
             "skillAmpRatio": 0
           },
           {
             "level": 5,
             "baseDamage": 20,
-            "attackPowerRatio": 0.25,
+            "attackPowerRatio": 0.2,
             "skillAmpRatio": 0
           }
         ],
-        "raw": "피해량 [4 / 8 / 12 / 16 / 20] (+공격력의 25%)",
+        "raw": "맹공격(E) > 피해량 4/8/12/16/20(+공격력의 25%) → 4/8/12/16/20(+공격력의 20%)",
         "sourceLabel": "피해량",
         "entries": [
           {
@@ -37609,35 +37609,35 @@
               {
                 "level": 1,
                 "baseDamage": 4,
-                "attackPowerRatio": 0.25,
+                "attackPowerRatio": 0.2,
                 "skillAmpRatio": 0
               },
               {
                 "level": 2,
                 "baseDamage": 8,
-                "attackPowerRatio": 0.25,
+                "attackPowerRatio": 0.2,
                 "skillAmpRatio": 0
               },
               {
                 "level": 3,
                 "baseDamage": 12,
-                "attackPowerRatio": 0.25,
+                "attackPowerRatio": 0.2,
                 "skillAmpRatio": 0
               },
               {
                 "level": 4,
                 "baseDamage": 16,
-                "attackPowerRatio": 0.25,
+                "attackPowerRatio": 0.2,
                 "skillAmpRatio": 0
               },
               {
                 "level": 5,
                 "baseDamage": 20,
-                "attackPowerRatio": 0.25,
+                "attackPowerRatio": 0.2,
                 "skillAmpRatio": 0
               }
             ],
-            "raw": "피해량 [4 / 8 / 12 / 16 / 20] (+공격력의 25%)",
+            "raw": "맹공격(E) > 피해량 4/8/12/16/20(+공격력의 25%) → 4/8/12/16/20(+공격력의 20%)",
             "historyMismatch": {
               "text": "attackPowerRatio 설명란 [0.25], 역사 마지막 0.15: 시즌 5에서는 너프 후유증으로 좋은 모습을 보여주지 못하는 와중 기본 방어력 증가, 맹공격(E)의 공격력 계수 10%에서 15%로 증가, 분노의 일격(Q) 최대 중첩 시 피해량 증가량이 20%에서 25%로 증가했다. 또한 키아라와 마커스의 너프로 인해 케네스가 반사이익을 봤다."
             }
@@ -39001,34 +39001,34 @@
                 "level": 1,
                 "baseDamage": 70,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.3
+                "skillAmpRatio": 0.35
               },
               {
                 "level": 2,
                 "baseDamage": 85,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.3
+                "skillAmpRatio": 0.35
               },
               {
                 "level": 3,
                 "baseDamage": 100,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.3
+                "skillAmpRatio": 0.35
               },
               {
                 "level": 4,
                 "baseDamage": 115,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.3
+                "skillAmpRatio": 0.35
               },
               {
                 "level": 5,
                 "baseDamage": 130,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.3
+                "skillAmpRatio": 0.35
               }
             ],
-            "raw": "보호막 흡수량 [70 / 85 / 100 / 115 / 130] (+스킬 증폭의 30%)"
+            "raw": "피네(W) > 보호막량 70/85/100/115/130(+스킬 증폭의 30%) → 70/85/100/115/130(+스킬 증폭의 35%)"
           }
         ]
       },
@@ -39919,7 +39919,7 @@
             "extraRatios": [
               {
                 "stat": "대상 현재 체력",
-                "ratio": 0.15
+                "ratio": 0.12
               }
             ]
           },
@@ -39931,7 +39931,7 @@
             "extraRatios": [
               {
                 "stat": "대상 현재 체력",
-                "ratio": 0.15
+                "ratio": 0.12
               }
             ]
           },
@@ -39943,12 +39943,12 @@
             "extraRatios": [
               {
                 "stat": "대상 현재 체력",
-                "ratio": 0.15
+                "ratio": 0.12
               }
             ]
           }
         ],
-        "raw": "피해량 [75 / 150 / 225] (+스킬 증폭의 40%) (+대상 현재 체력의 15%)",
+        "raw": "처형식(R) > 피해량 75/150/225(+스킬 증폭의 40%)(+대상 현재 체력의 15%) → 75/150/225(+스킬 증폭의 40%)(+대상 현재 체력의 12%)",
         "sourceLabel": "피해량",
         "entries": [
           {
@@ -39962,7 +39962,7 @@
                 "extraRatios": [
                   {
                     "stat": "대상 현재 체력",
-                    "ratio": 0.15
+                    "ratio": 0.12
                   }
                 ]
               },
@@ -39974,7 +39974,7 @@
                 "extraRatios": [
                   {
                     "stat": "대상 현재 체력",
-                    "ratio": 0.15
+                    "ratio": 0.12
                   }
                 ]
               },
@@ -39986,12 +39986,12 @@
                 "extraRatios": [
                   {
                     "stat": "대상 현재 체력",
-                    "ratio": 0.15
+                    "ratio": 0.12
                   }
                 ]
               }
             ],
-            "raw": "피해량 [75 / 150 / 225] (+스킬 증폭의 40%) (+대상 현재 체력의 15%)"
+            "raw": "처형식(R) > 피해량 75/150/225(+스킬 증폭의 40%)(+대상 현재 체력의 15%) → 75/150/225(+스킬 증폭의 40%)(+대상 현재 체력의 12%)"
           }
         ]
       }
@@ -42180,30 +42180,30 @@
               },
               {
                 "level": 2,
-                "baseDamage": 70,
+                "baseDamage": 75,
                 "attackPowerRatio": 1,
                 "skillAmpRatio": 0
               },
               {
                 "level": 3,
-                "baseDamage": 90,
+                "baseDamage": 100,
                 "attackPowerRatio": 1,
                 "skillAmpRatio": 0
               },
               {
                 "level": 4,
-                "baseDamage": 110,
+                "baseDamage": 125,
                 "attackPowerRatio": 1,
                 "skillAmpRatio": 0
               },
               {
                 "level": 5,
-                "baseDamage": 130,
+                "baseDamage": 150,
                 "attackPowerRatio": 1,
                 "skillAmpRatio": 0
               }
             ],
-            "raw": "보호막 흡수량 [50 / 70 / 90 / 110 / 130] (+공격력의 100%)"
+            "raw": "양자 얽힘(W) > 보호막량 50/70/90/110/130(+공격력의 100%) → 50/75/100/125/150(+공격력의 100%)"
           },
           {
             "label": "[다른 가능성] 피해량",
@@ -42321,36 +42321,36 @@
         "levels": [
           {
             "level": 1,
-            "baseDamage": 60,
-            "attackPowerRatio": 0.8,
+            "baseDamage": 80,
+            "attackPowerRatio": 0.65,
             "skillAmpRatio": 0
           },
           {
             "level": 2,
-            "baseDamage": 80,
-            "attackPowerRatio": 0.8,
+            "baseDamage": 100,
+            "attackPowerRatio": 0.65,
             "skillAmpRatio": 0
           },
           {
             "level": 3,
-            "baseDamage": 100,
-            "attackPowerRatio": 0.8,
+            "baseDamage": 120,
+            "attackPowerRatio": 0.65,
             "skillAmpRatio": 0
           },
           {
             "level": 4,
-            "baseDamage": 120,
-            "attackPowerRatio": 0.8,
+            "baseDamage": 140,
+            "attackPowerRatio": 0.65,
             "skillAmpRatio": 0
           },
           {
             "level": 5,
-            "baseDamage": 140,
-            "attackPowerRatio": 0.8,
+            "baseDamage": 160,
+            "attackPowerRatio": 0.65,
             "skillAmpRatio": 0
           }
         ],
-        "raw": "피해량 [60 / 80 / 100 / 120 / 140] (+공격력의 80%)",
+        "raw": "경로 적분(E) > 피해량 60/80/100/120/140(+공격력의 80%) → 80/100/120/140/160(+공격력의 65%)",
         "sourceLabel": "피해량",
         "entries": [
           {
@@ -42358,36 +42358,36 @@
             "levels": [
               {
                 "level": 1,
-                "baseDamage": 60,
-                "attackPowerRatio": 0.8,
+                "baseDamage": 80,
+                "attackPowerRatio": 0.65,
                 "skillAmpRatio": 0
               },
               {
                 "level": 2,
-                "baseDamage": 80,
-                "attackPowerRatio": 0.8,
+                "baseDamage": 100,
+                "attackPowerRatio": 0.65,
                 "skillAmpRatio": 0
               },
               {
                 "level": 3,
-                "baseDamage": 100,
-                "attackPowerRatio": 0.8,
+                "baseDamage": 120,
+                "attackPowerRatio": 0.65,
                 "skillAmpRatio": 0
               },
               {
                 "level": 4,
-                "baseDamage": 120,
-                "attackPowerRatio": 0.8,
+                "baseDamage": 140,
+                "attackPowerRatio": 0.65,
                 "skillAmpRatio": 0
               },
               {
                 "level": 5,
-                "baseDamage": 140,
-                "attackPowerRatio": 0.8,
+                "baseDamage": 160,
+                "attackPowerRatio": 0.65,
                 "skillAmpRatio": 0
               }
             ],
-            "raw": "피해량 [60 / 80 / 100 / 120 / 140] (+공격력의 80%)"
+            "raw": "경로 적분(E) > 피해량 60/80/100/120/140(+공격력의 80%) → 80/100/120/140/160(+공격력의 65%)"
           },
           {
             "label": "[다른 가능성] 피해량",
@@ -47247,34 +47247,34 @@
                 "level": 1,
                 "baseDamage": 60,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.35
+                "skillAmpRatio": 0.4
               },
               {
                 "level": 2,
                 "baseDamage": 85,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.35
+                "skillAmpRatio": 0.4
               },
               {
                 "level": 3,
                 "baseDamage": 110,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.35
+                "skillAmpRatio": 0.4
               },
               {
                 "level": 4,
                 "baseDamage": 135,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.35
+                "skillAmpRatio": 0.4
               },
               {
                 "level": 5,
                 "baseDamage": 160,
                 "attackPowerRatio": 0,
-                "skillAmpRatio": 0.35
+                "skillAmpRatio": 0.4
               }
             ],
-            "raw": "보호막 흡수량 [60 / 85 / 110 / 135 / 160] (+스킬 증폭의 35%)"
+            "raw": "죄의 굴레(E) > 백경 보호막량 60/85/110/135/160(+스킬 증폭의 35%) → 60/85/110/135/160(+스킬 증폭의 40%)"
           }
         ]
       },
